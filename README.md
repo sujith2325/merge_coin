@@ -145,6 +145,7 @@ Morphs to match the dominant tier during a 10-to-1 merge, bridging difficult gap
 ❄️ Ice / Frozen Coins (❄️) (Introduced in Level 4+):
 Encased in crystalline frost and cannot be picked up or moved.
 Shockwave Shatter: When an adjacent column executes a 10-to-1 merge cascade, the shockwave shatters the ice block with a glass-break sound effect and frees the coin!
+
 ⚠️ Automatic Deadlock Detection:
 Evaluates valid moves across all columns and incoming supply coins after every move.
 If no valid moves exist, a warning banner gently pulses at the top: "⚠️ No moves left! Try 🔀 Shuffle or ↩️ Undo", and highlights the booster buttons with a golden halo.
@@ -162,18 +163,8 @@ Prominently displays the classic 5 lives indicator in the top header.
 The game features an entirely procedural physical-modeling acoustic engine built with the Web Audio API (zero external .mp3 or .wav dependencies):
 
 Inharmonic Metallic Coin Clinks: Synthesizes the exact acoustic resonance of struck metal discs using multi-mode inharmonic frequencies (
-𝑓
-0
-f
-0
-	​
+𝑓0f0	, 1.68
 
-, 
-1.68
-𝑓
-0
-1.68f
-0
 	​
 
 , 
