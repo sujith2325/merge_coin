@@ -59,43 +59,15 @@ Moving Column 2
 → Column 1 transfers 
 min
 ⁡
-(
-4
-,
-3
-)
-=
-3
+(4,3) = 3
 min(4,3)=3 coins into Column 1.
-Column 1 reaches 
-7
-+
-3
-=
-10
-/
-10
+Column 1 reaches 7 + 3 = 10 / 10
+
 7+3=10/10 and immediately triggers the 10-to-1 fusion cascade into a single higher-tier coin!
 Column 2 retains the leftover 
-4
-−
-3
-=
-1
-4−3=1 coin!
-5. Base-10 Fusion (
-10
-×
-Coin 
-𝑁
-→
-1
-×
-Coin 
-𝑁
-+
-1
-10×Coin N→1×Coin N+1)
+4 − 3 = 1 , 4−3=1 coin!
+5. Base-10 Fusion ( 10 × Coin 𝑁 → 1 ×  Coin 𝑁 + 1 , 10×Coin N→1×Coin N+1)
+
 When 10 matching coins accumulate in a single column:
 The column shakes and flashes with golden light (anim-merge-fuse).
 The board performs a subtle haptic screen-shake.
