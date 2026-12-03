@@ -1,8 +1,10 @@
 🎮 Core Game Mechanics
+
 1. Board Layout (10 Chute Columns)
 The board is styled as a carved, polished mahogany tray with 10 vertical chute columns arranged in a 
 5 × 2
-5×2 grid:
+
+2. 5×2 grid:
 Columns 1–5 (Upper Row): Unlocked and ready to receive coins from the start.
 Columns 6–10 (Lower Row): Locked initially with multiple progression pathways:
 Column 6: Unlocks free at Level 10 (or for 100 Credits).
@@ -14,7 +16,7 @@ Column 10 (VIP Lock): Permanent unlock for 100 Credits.
 3. 3D Coin Stacking (Up to 10 Coins per Chute)
 Each chute holds a stack of up to 10 cylindrical coins.
 The base of a stack or color group displays its circular embossed face with the tier numeral (1, 2, 3...).
-Coins stacked above display realistic 3D milled metallic rims with alternating serration teeth and specular highlights.
+4. Coins stacked above display realistic 3D milled metallic rims with alternating serration teeth and specular highlights.
 A live occupancy badge at the top tracks height (0/10 to 10/10).
 
 5. Dual Controls: Drag-and-Drop + Click-to-Select + Pocket Sort 🟢 DEAL
@@ -29,38 +31,27 @@ Click any target column to transfer coins immediately.
 Clicking the same column deselects it; clicking another column with coins switches the selection.
 Direct 3D Drag & Drop:
 Click and drag the top coin group with a 3D perspective shadow proxy and drop directly into another column.
-Placement Rules: A column accepts coins if it has available room (total coins 
-<10 
-<10) and either the column is empty or its top coin matches the incoming coin's tier (or is a Rainbow wildcard).
+Placement Rules: A column accepts coins if it has available room (total coins  <10  <10) and either the column is empty or its top coin matches the incoming coin's tier (or is a Rainbow wildcard).
+
 Visual Validation: Columns highlight with a radiant green track for valid drops and red for full/invalid placements.
 
 4. Partial Transfer Algorithm
 Unlike simple sorting games that block moves when a column cannot fit an entire stack, this engine implements an exact Partial Fill Algorithm:
 availableSpace
-=capacity(10)
-−
-targetCount
+=capacity(10) − targetCount
 availableSpace=capacity(10)−targetCount
-transferCount
-=
-min
-(sourceCoins.length,availableSpace)
-transferCount=min(sourceCoins.length,availableSpace)
-remainingCount=sourceCoins.length
-−
-transferCount
+transferCount = min (sourceCoins.length,availableSpace)
+transferCount= min (sourceCoins.length,availableSpace)
+remainingCount=sourceCoins.length − transferCount
 remainingCount=sourceCoins.length−transferCount
 
 Real Gameplay Example:
 Column 1 has 7 coins (capacity 10, space for 3).
 Column 2 has 4 coins of the same tier.
-Moving Column 2 
-→
-→ Column 1 transfers 
-min
+Moving Column 2  →
+→ Column 1 transfers min
 ⁡
-(4,3) = 3
-min(4,3)=3 coins into Column 1.
+(4,3) = 3 min(4,3)=3 coins into Column 1.
 Column 1 reaches 7 + 3 = 10 / 10
 
 7+3=10/10 and immediately triggers the 10-to-1 fusion cascade into a single higher-tier coin!
